@@ -1,10 +1,10 @@
 {
   "name": "Misook Kang",
   "affiliation": "Yeungnam University",
-  "citedby": 17187,
+  "citedby": 17201,
   "hindex": 67,
   "i10index": 352,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "publications": [
     {
       "title": "Engineering Bifunctional NiFeCo-LDH/g-C3N4 heterojunctions for enhanced charge separation and sustainable hydrogen generation",
@@ -51,7 +51,7 @@
       "authors": "GR Reddy, M Kang",
       "year": "2026",
       "venue": "Journal of Energy Storage 182, 124836, 2026",
-      "num_citations": 2,
+      "num_citations": 3,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:4Yq6kJLCcecC"
     },
     {
@@ -75,14 +75,14 @@
       "authors": "J Lee, Y Kim, BS Kwak, S Lee, G Kim, B Kim, H Jeong, Y Im, S Pandey, ...",
       "year": "2026",
       "venue": "Energy & Environmental Materials, e70493, 2026",
-      "num_citations": 3,
+      "num_citations": 4,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:ji7lAbPyDbYC"
     },
     {
       "title": "Nitrogen‐Stitched rGO/Graphite Bilayer Anodes for Accelerated Li‐Ion Transport and Interfacial Charge Regulation",
       "authors": "H Moon, RK Chava, KK Mandari, A Raja, Y Im, J Yoo, M Kang",
       "year": "2026",
-      "venue": "Carbon Energy, e70268, 2026",
+      "venue": "Carbon Energy 8 (11), e70268, 2026",
       "num_citations": 1,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:Og1tA8FjbJAC"
     },
@@ -795,7 +795,7 @@
       "authors": "K Kannaiyan, GS Lekshmi, S Ramakrishna, M Kang, V Kumaravel",
       "year": "2023",
       "venue": "Energy 284, 129358, 2023",
-      "num_citations": 109,
+      "num_citations": 110,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:LXmCCkuhhTsC"
     },
     {
@@ -947,7 +947,7 @@
       "authors": "S Pandey, E Makhado, S Kim, M Kang",
       "year": "2023",
       "venue": "Environmental Research 217, 114909, 2023",
-      "num_citations": 142,
+      "num_citations": 143,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:BrOSOlqYqPUC"
     },
     {
@@ -1483,7 +1483,7 @@
       "authors": "H Park, BH Park, J Choi, S Kim, T Kim, YS Youn, N Son, JH Kim, M Kang",
       "year": "2020",
       "venue": "Nanomaterials 10 (9), 1727, 2020",
-      "num_citations": 97,
+      "num_citations": 98,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:jgBuDB5drN8C"
     },
     {
@@ -1851,7 +1851,7 @@
       "authors": "YS Park, M Kang, P Byeon, SY Chung, T Nakayama, T Ko, H Hwang",
       "year": "2018",
       "venue": "Journal of Power Sources 397, 318-324, 2018",
-      "num_citations": 66,
+      "num_citations": 67,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:QYdC8u9Cj1oC"
     },
     {
@@ -2019,7 +2019,7 @@
       "authors": "KK Mandari, AKR Police, JY Do, M Kang, C Byon",
       "year": "2018",
       "venue": "International Journal of Hydrogen Energy 43 (4), 2073-2082, 2018",
-      "num_citations": 123,
+      "num_citations": 124,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:YohjEiUPhakC"
     },
     {
@@ -2811,7 +2811,7 @@
       "authors": "V Tamilavan, AY Kim, HB Kim, M Kang, MH Hyun",
       "year": "2014",
       "venue": "Tetrahedron 70 (2), 371-379, 2014",
-      "num_citations": 14,
+      "num_citations": 13,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:vRqMK49ujn8C"
     },
     {
@@ -2971,7 +2971,7 @@
       "authors": "NK Park, HY Choi, DH Kim, TJ Lee, M Kang, WG Lee, HD Kim, JW Park",
       "year": "2013",
       "venue": "Journal of crystal growth 373, 88-91, 2013",
-      "num_citations": 60,
+      "num_citations": 61,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:738O_yMBCRsC"
     },
     {
@@ -3299,7 +3299,7 @@
       "authors": "Y Lee, J Chae, M Kang",
       "year": "2010",
       "venue": "Journal of Industrial and Engineering Chemistry 16 (4), 609-614, 2010",
-      "num_citations": 146,
+      "num_citations": 147,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:ZeXyd9-uunAC"
     },
     {
@@ -3555,7 +3555,7 @@
       "authors": "HJ Choi, JS Kim, M Kang",
       "year": "2007",
       "venue": "Bulletin of the Korean Chemical Society 28 (4), 581-588, 2007",
-      "num_citations": 26,
+      "num_citations": 27,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:u_35RYKgDlwC"
     },
     {
@@ -3603,7 +3603,7 @@
       "authors": "MK Yeo, M Kang",
       "year": "2006",
       "venue": "Water research 40 (9), 1906-1914, 2006",
-      "num_citations": 82,
+      "num_citations": 84,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:r0BpntZqJG4C"
     },
     {
@@ -3687,14 +3687,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:70eg2SAEIzsC"
     },
     {
-      "title": "Preparation of a TiO2 film using a TEOS binder and its application to the photodegradation of benzene",
-      "authors": "SW Kim, M Kang, SJ Choung",
-      "year": "2005",
-      "venue": "J. Ind. Eng. Chem 11 (3), 416-424, 2005",
-      "num_citations": 18,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:u9iWguZQMMsC"
-    },
-    {
       "title": "Synthesis and characterization of Al-, Bi-, and Fe-incorporated mesoporous titanosilicate (MPTS) materials and their hydrophilic properties",
       "authors": "M Kang, MH Lee",
       "year": "2005",
@@ -3703,20 +3695,28 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:RGFaLdJalmkC"
     },
     {
-      "title": "Methyl orange removal in a liquid photo-system with nanometer sized V/TiO2 particle",
-      "authors": "M Kang, DH Choi, SJ Choung",
-      "year": "2005",
-      "venue": "Journal of Industrial and Engineering Chemistry 11 (2), 240-247, 2005",
-      "num_citations": 16,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:SeFeTyx0c_EC"
-    },
-    {
       "title": "상온 방전 플라즈마-광촉매 (Mn-Ti-MCM-41) 복합 시스템에 놓인 고농도 톨루엔의 분해성능",
       "authors": "반지영， 손연희， 이성철， 강미숙， 정석진， 성준용",
       "year": "2005",
       "venue": "공업화학= Applied chemistry for engineering 16 (3), 413-421, 2005",
       "num_citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:_OXeSy2IsFwC"
+    },
+    {
+      "title": "Preparation of a  Film Using a TEOS Binder and Its Application to the Photodegradation of Benzene",
+      "authors": "SW Kim, MS Kang, SJ Choung",
+      "year": "2005",
+      "venue": "Journal of Industrial and Engineering Chemistry 11 (3), 416-424, 2005",
+      "num_citations": 19,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:u9iWguZQMMsC"
+    },
+    {
+      "title": "Methyl Orange Removal in a Liquid Photo-System with Nanometer Sized V/ Particle",
+      "authors": "MS Kang, DH Choi, SJ Cheung",
+      "year": "2005",
+      "venue": "Journal of Industrial and Engineering Chemistry 11 (2), 240-247, 2005",
+      "num_citations": 17,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:SeFeTyx0c_EC"
     },
     {
       "title": "Synthesis of high concentration titanium-incorporated nanoporous silicates (Ti-NPS) and their photocatalytic performance for toluene oxidation",
@@ -3755,7 +3755,7 @@
       "authors": "SC Lee, JH Jang, BY Lee, JS Kim, M Kang, SB Lee, MJ Choi, SJ Choung",
       "year": "2004",
       "venue": "Journal of Molecular Catalysis A: Chemical 210 (1-2), 131-141, 2004",
-      "num_citations": 53,
+      "num_citations": 52,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:pqnbT2bcN3wC"
     },
     {
@@ -3891,7 +3891,7 @@
       "authors": "M Kang, BJ Kim, SM Cho, CH Chung, BW Kim, GY Han, KJ Yoon",
       "year": "2002",
       "venue": "Journal of molecular catalysis A: chemical 180 (1-2), 125-132, 2002",
-      "num_citations": 195,
+      "num_citations": 197,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:mVmsd5A6BfQC"
     },
     {
