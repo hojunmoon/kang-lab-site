@@ -4,7 +4,7 @@
   "citedby": 17258,
   "hindex": 67,
   "i10index": 352,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "publications": [
     {
       "title": "Engineering Bifunctional NiFeCo-LDH/g-C3N4 heterojunctions for enhanced charge separation and sustainable hydrogen generation",
@@ -1395,7 +1395,7 @@
       "authors": "Y Jia, W Zhang, JY Do, M Kang, C Liu",
       "year": "2020",
       "venue": "Chemical Engineering Journal 402, 126193, 2020",
-      "num_citations": 101,
+      "num_citations": 102,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:CaZNVDsoPx4C"
     },
     {
@@ -2931,7 +2931,7 @@
       "authors": "JS Lee, HS Kim, NK Park, TJ Lee, M Kang",
       "year": "2013",
       "venue": "Chemical engineering journal 230, 351-360, 2013",
-      "num_citations": 130,
+      "num_citations": 129,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:g5m5HwL7SMYC"
     },
     {
@@ -3951,6 +3951,14 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:2P1L_qKh6hAC"
     },
     {
+      "title": "Synthesis of Ga-silicate and Its Catalytic Performance for NO Removal under the Presence of Water",
+      "authors": "MS Kang, YS Yoon, MH Um",
+      "year": "1999",
+      "venue": "한국대기환경학회지 (영문) 15 (E), 1-8, 1999",
+      "num_citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:0EnyYjriUFMC"
+    },
+    {
       "title": "Synthesis of NiAPSO-34 catalysts containing a larger concentration of Ni and effect of its sulfidation on methanol conversion",
       "authors": "M Kang, T Inui",
       "year": "1999",
@@ -3997,14 +4005,6 @@
       "venue": "Journal of Korean society for atmospheric environment= 한국대기환경학회지 15 …, 1999",
       "num_citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:p__nRnzSRKYC"
-    },
-    {
-      "title": "Synthesis of Ga-silicate and Its Catalytic Performance for NO Removal under the Presence of Water",
-      "authors": "M Kang, YS Yoon, MH Um",
-      "year": "1999",
-      "venue": "Journal of Korean Society for Atmospheric Environment 15 (E), 1-8, 1999",
-      "num_citations": 0,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=JHrp3gcAAAAJ&citation_for_view=JHrp3gcAAAAJ:0EnyYjriUFMC"
     },
     {
       "title": "Synthesis of CoAPSO-34s by Rapid Crystallization and Their Catalytic Performance on NO Decomposition",
